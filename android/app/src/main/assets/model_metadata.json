@@ -1,0 +1,21 @@
+{
+  "model_version": "1.0.0",
+  "total_features": 2064,
+  "hash_buckets": 2048,
+  "struct_features": 16,
+  "outputs": [
+    "scam_probability",
+    "intent_action_pressure",
+    "intent_credential_request",
+    "intent_financial_claim",
+    "suspicious_uncertainty"
+  ],
+  "ambiguity_band": {
+    "low": 0.28,
+    "high": 0.78
+  },
+  "best_val_loss": 0.19844169914722443,
+  "tflite_parity_max_diff": 1.1920928955078125e-07,
+  "model_size_bytes": 538888,
+  "learned_csv_samples_merged": 0
+}

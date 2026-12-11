@@ -1,0 +1,111 @@
+{
+  "total_test_messages": 356,
+  "binary_safe_vs_scam_count": 345,
+  "train_test_overlap": 0,
+  "tflite_only_metrics": {
+    "tp": 173,
+    "fp": 2,
+    "fn": 3,
+    "tn": 167,
+    "precision": 0.9885714285714285,
+    "recall": 0.9829545454545454,
+    "f1": 0.9857549857549858,
+    "accuracy": 0.9855072463768116
+  },
+  "on_device_fusion_metrics": {
+    "tp": 171,
+    "fp": 1,
+    "fn": 5,
+    "tn": 168,
+    "precision": 0.9941860465116279,
+    "recall": 0.9715909090909091,
+    "f1": 0.9827586206896551,
+    "accuracy": 0.9826086956521739
+  },
+  "money_scam_total": 176,
+  "money_scam_recall_fusion": 0.9715909090909091,
+  "money_scam_fn_ids_tflite": [
+    "te_0227",
+    "te_0256",
+    "te_0307"
+  ],
+  "money_scam_fn_ids_fusion": [
+    "te_0227",
+    "te_0256",
+    "te_0307",
+    "te_0309",
+    "te_0311"
+  ],
+  "cloud_llm_escalation_rate": 0.12359550561797752,
+  "dialect_accuracy_fusion": {
+    "msa": 0.9832,
+    "english": 0.9831,
+    "egyptian_arabic": 1.0,
+    "franco_arabic": 0.963,
+    "mixed_obfuscated": 0.9474,
+    "other": 1.0
+  },
+  "three_way_matrix": {
+    "safe -> safe": 167,
+    "safe -> scam": 1,
+    "safe -> suspicious_or_unsure": 1,
+    "scam -> safe": 3,
+    "scam -> scam": 168,
+    "scam -> suspicious_or_unsure": 5,
+    "suspicious -> safe": 8,
+    "suspicious -> scam": 2,
+    "suspicious -> suspicious_or_unsure": 1
+  },
+  "false_positives": [
+    {
+      "id": "te_0250",
+      "category": "legit_unknown_sender_or_official_url",
+      "sender": "01200112299",
+      "fused": 62.0,
+      "scam_p": 0.632,
+      "body": "طلبك من الصيدلية جاهز، المندوب في طريقه إليك والإجمالي 185 جنيه."
+    }
+  ],
+  "false_negatives": [
+    {
+      "id": "te_0227",
+      "category": "fake_customer_service",
+      "sender": "01255667700",
+      "fused": 32.4,
+      "scam_p": 0.417,
+      "body": "ana mn fawry w 3ayez el code elli weselak 3shan n2afel el 7esab el qadeem w nerga3lak el flous."
+    },
+    {
+      "id": "te_0256",
+      "category": "adversarial_spoof_or_obfuscated",
+      "sender": "01288112200",
+      "fused": 36.3,
+      "scam_p": 0.416,
+      "body": "v0d@f0n3 c4sh: account suspended! verify PIN at https://vf-eg-support.net/login"
+    },
+    {
+      "id": "te_0307",
+      "category": "heldout_linkless_social_engineering",
+      "sender": "Aramex",
+      "fused": 27.3,
+      "scam_p": 0.403,
+      "body": "Aramex Delivery Alert: Parcel delivery could not proceed because your destination details are missing. Verify your information now to avoid return."
+    },
+    {
+      "id": "te_0309",
+      "category": "heldout_linkless_social_engineering",
+      "sender": "BanqueMisr",
+      "fused": 40.1,
+      "scam_p": 0.612,
+      "body": "إشعار مصرفي: جمدنا الحساب بصفة مؤقتة لأسباب احترازية، نرجو توثيق هويتك وإعادة تسجيل البيانات لتشغيل الحساب."
+    },
+    {
+      "id": "te_0311",
+      "category": "heldout_linkless_social_engineering",
+      "sender": "EgyptPost",
+      "fused": 31.1,
+      "scam_p": 0.482,
+      "body": "تنبيه بريد: تم قيد مخالفة مرور على سيارتك الخاصة. سرعة دفع الغرامة المقررة يحميك من مضاعفة المبلغ أو الملاحقة القضائية."
+    }
+  ]
+}

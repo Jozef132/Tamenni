@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حارس الرسائل - SMS Guard</string>
+    <string name="app_short_name">حارس الرسائل</string>
+    <string name="service_notification_channel">مراقبة الرسائل الفورية</string>
+    <string name="verdict_notification_channel">تنبيهات فحص الرسائل</string>
+    <string name="service_running_title">حارس الرسائل شغال في الخلفية</string>
+    <string name="service_running_body">جاري فحص الرسالة الواردة لحمايتك من النصب</string>
+</resources>

@@ -1,0 +1,4 @@
+-keep class com.smsguard.egypt.domain.model.** { *; }
+-keep class com.smsguard.egypt.data.remote.** { *; }
+-keep class net.zetetic.** { *; }
+-keep class org.tensorflow.lite.** { *; }
